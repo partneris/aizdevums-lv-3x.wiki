@@ -57,4 +57,33 @@ And set Auto Update Currency to: `No`
 &emsp;
 [![alt_text](https://partneris.lv/image/data/button/website-development-button2.png "Website Development by Partneris")](https://partneris.net/)
 
+### Instalēšana
 
+1. Pirms izmaiņu veikšanas izveidojiet sava internetveikala failu un datubāzes rezerves kopiju.
+
+2. Go to admin Extensions -> Extension Installer and upload the installation package.
+
+3. Jūsu interneta veikala vadības paneļa galvenajā izvēlnē izvēlieties `Paplašinājumi -> Apmaksas veidi` (_`Extensions -> Payment`_), nospiediet "Uzstādīt" (*Install*) pretī "Ⓟ Aizdevums" (_Ⓟ Aizdevums_).
+
+4. Jūsu interneta veikala vadības paneļa galvenajā izvēlnē izvēlieties `Paplašinājumi -> Apmaksas veidi` (_`Extensions -> Payment`_) un nospiediet "Rediģēt" (*Edit*) pretī "Ⓟ Aizdevums" (_Ⓟ Aizdevums_).
+
+    **Atvērsies lapa ar ailēm, kuras jāaizpilda:**
+	   - **"Production mode"** - atstat atkekšķētu testa režimam, iekeksējiet production režimam;
+
+	   - **"Minimum"** - jābūt 70, bet jāskatas aizdevums.lv lapā;
+	   
+	   - **"Partner Code"** - jāsaņem pie aizdevums.lv;
+
+	   - **"Order Status"** - pasūtījuma stāvoklis pēc noformēšanas;
+
+	   - **"Geo Zone"** - darbības reģions;
+	   
+       - **"Status"** - norādiet stāvokli "Enabled" (*Ieslēgts*);
+    
+       - **"Sort Order"** - norādiet kārtošanas secību, kurā apmaksas veids "Aizdevums" parādīsies starp pārējiem apmaksas veidiem;
+
+	   - **"Calculator ID"** - jāsaņem pie aizdevums.lv (katram veikalam un katrai valodai savs atsevišķs Calculator ID).
+
+5. Saglabājiet izmaiņas, nospiežot "Saglabāt" (_Save_).
+
+**Modulis ir gatavs lietošanai!**
