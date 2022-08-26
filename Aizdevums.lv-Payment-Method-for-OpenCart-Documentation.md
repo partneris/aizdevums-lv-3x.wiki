@@ -36,8 +36,6 @@ This OpenCart extension will allow customer to select as payment method credit f
 
 Then save changes by clicking "save" (saglabāt/cохранить).
 
-7. Go to admin system -> `Localisation` -> `Languages` and make sure that code for "latvian" language is "lv" and code for "russian" language is "ru".
-
 **Now you can use the module!**
 
 ### Admin Screenshots
