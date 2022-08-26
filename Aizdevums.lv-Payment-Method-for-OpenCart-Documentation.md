@@ -32,9 +32,9 @@ Then save changes by clicking "save" (saglabāt/cохранить).
 **Now you can use the module!**
 
 
-### Admin Screenshot
+### Srorefront Screenshot
 
-![alt_text](https://partneris.lv/image/documentation/dual-price-currency/dual-price-admin.png)
+![alt_text](https://partneris.lv/image/documentation/aizdevums-lv-3x/calculator.png)
 
 &nbsp;
 &nbsp; 
