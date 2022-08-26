@@ -1,47 +1,33 @@
 ![alt_text](https://partneris.lv/image/data/partneris-logo/partneris-logo-320x73.png)
 ## Short Description
 
-This OpenCart extension will allow to show 2 currencies on any page - the store default currency and the alternate currency (in brackets), also on invoices and emails.
-
-This extension is intended to support the OpneCart installations in countries that transition from their local currency to EURO. Usually, the requirement is to display both currencies during the transition time.
-
+This OpenCart extension will allow customer to select as payment method credit from aizdevums.lv.
 
 ## Demonstration
 
-Demo available:
-
-* Frontend [here](https://opencartcart.com/pdcoc3/index.php?route=product/product&product_id=43)
-* Backend [here](https://opencartcart.com/pdcoc3/admin/index.php?route=extension/module/dual_price)
+* [Frontend Demo](https://opencartcart.com/pdcoc3/index.php?route=product/product&product_id=43)
+* [Backend Admin Demo](https://opencartcart.com/pdcoc3/admin/index.php?route=extension/module/dual_price)
     * Username: `demo`
     * Password: `demo`(without update permissions).
 
-## Installation And Setup for OpenCart 2.3.x and 3.x
-
+## Instalation
 1. Make a backup of store files and database before you install the module (just a healthy habit).
-2. Go to admin `Extensions -> Extension Installer` and upload file _dual_price_oc3_v.x.x.x.ocmod.zip_.
+2. Go to admin `Extensions -> Extension Installer` and upload file _aizdevums-lv-payment-oc3.0.x_v.x.x.x.ocmod.zip_.
 3. Go to admin `Extensions -> Modifications` and click the Refresh button.
-4. Go to admin <code><em>Extensions -> Extensions -> [Modules] -> Price Dual Currency</em></code> and click "<em>Install</em>".
-5. Find "Price Dual Currency" and click "Edit".
-6. A page will open with options you need to choose:
-     * Status: `Enabled`
-     * Additional currency: `EUR`
-     * CSS: (if you want to make a different styling for your additional currency)
+4. Go to admin <code><em>Extensions -> Extensions -> [Payments] -> find Aizdevums</em></code> and click "<em>Install</em>".
+5. Find "Aizdevums" and click "Edit".
+6. A page will open with a form you need to fill:
 
-     Add your styling code like this:
+"Minimum": write minimum amount that must be achieved to activate this module (see it here http://www.aizdevums.lv/);
+"Partner Code": this code you must get from http://www.aizdevums.lv/;
+"Order Status": write order status after payment;
+"Geo Zone": a geo zone to which this method will be available (usually all zones in Latvia);
+"Status": select status "enabled";
+"Sort Order": enter sort order.
 
-    ```
-    span.alt-price {
-     font-size: 12px;
-    }
-    ```
+Then save changes by clicking "save" (saglabāt/cохранить).
 
-   Then save changes by clicking "Save".
-
-7. Make sure that you have disabled automatic currency updates. 
-
-Go to `System` → `Settings` → `Edit` (your store), then open Local tab 
-
-And set Auto Update Currency to: `No`
+7. Go to admin system -> `Localisation` -> `Languages` and make sure that code for "latvian" language is "lv" and code for "russian" language is "ru".
 
 **Now you can use the module!**
 
@@ -57,33 +43,5 @@ And set Auto Update Currency to: `No`
 &emsp;
 [![alt_text](https://partneris.lv/image/data/button/website-development-button2.png "Website Development by Partneris")](https://partneris.net/)
 
-### Instalēšana
 
-1. Pirms izmaiņu veikšanas izveidojiet sava internetveikala failu un datubāzes rezerves kopiju.
 
-2. Go to admin Extensions -> Extension Installer and upload the installation package.
-
-3. Jūsu interneta veikala vadības paneļa galvenajā izvēlnē izvēlieties `Paplašinājumi -> Apmaksas veidi` (_`Extensions -> Payment`_), nospiediet "Uzstādīt" (*Install*) pretī "Ⓟ Aizdevums" (_Ⓟ Aizdevums_).
-
-4. Jūsu interneta veikala vadības paneļa galvenajā izvēlnē izvēlieties `Paplašinājumi -> Apmaksas veidi` (_`Extensions -> Payment`_) un nospiediet "Rediģēt" (*Edit*) pretī "Ⓟ Aizdevums" (_Ⓟ Aizdevums_).
-
-    **Atvērsies lapa ar ailēm, kuras jāaizpilda:**
-	   - **"Production mode"** - atstat atkekšķētu testa režimam, iekeksējiet production režimam;
-
-	   - **"Minimum"** - jābūt 70, bet jāskatas aizdevums.lv lapā;
-	   
-	   - **"Partner Code"** - jāsaņem pie aizdevums.lv;
-
-	   - **"Order Status"** - pasūtījuma stāvoklis pēc noformēšanas;
-
-	   - **"Geo Zone"** - darbības reģions;
-	   
-       - **"Status"** - norādiet stāvokli "Enabled" (*Ieslēgts*);
-    
-       - **"Sort Order"** - norādiet kārtošanas secību, kurā apmaksas veids "Aizdevums" parādīsies starp pārējiem apmaksas veidiem;
-
-	   - **"Calculator ID"** - jāsaņem pie aizdevums.lv (katram veikalam un katrai valodai savs atsevišķs Calculator ID).
-
-5. Saglabājiet izmaiņas, nospiežot "Saglabāt" (_Save_).
-
-**Modulis ir gatavs lietošanai!**
