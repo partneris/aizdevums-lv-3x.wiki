@@ -18,12 +18,21 @@ This OpenCart extension will allow customer to select as payment method credit f
 5. Find "Aizdevums" and click "Edit".
 6. A page will open with a form you need to fill:
 
-"Minimum": write minimum amount that must be achieved to activate this module (see it here http://www.aizdevums.lv/);
-"Partner Code": this code you must get from http://www.aizdevums.lv/;
-"Order Status": write order status after payment;
-"Geo Zone": a geo zone to which this method will be available (usually all zones in Latvia);
-"Status": select status "enabled";
-"Sort Order": enter sort order.
+**"Production Mode"**: leave unchecked for test mode, check for production mode;
+
+**"Minimum"**: write the minimum amount that must be achieved to activate this module, it should be 70, but  (see it here http://www.aizdevums.lv/);
+
+**"Partner Code"**: this code you must get from http://www.aizdevums.lv/;
+
+**"Order Status"**: write order status after payment;
+
+**"Geo Zone"**: a geo zone to which this method will be available (usually all zones in Latvia);
+
+**"Status"**: select status "enabled";
+
+**"Sort Order"**: enter sort order.
+
+**"Calculator ID"**: must be obtained from aizdevums.lv (each store and each language has its own Calculator ID).
 
 Then save changes by clicking "save" (saglabāt/cохранить).
 
@@ -31,10 +40,17 @@ Then save changes by clicking "save" (saglabāt/cохранить).
 
 **Now you can use the module!**
 
+### Admin Screenshots
+
+![alt_text](https://partneris.lv/image/documentation/aizdevums-lv-3x/aizdevums_form.png)
+
+![alt_text](https://partneris.lv/image/documentation/aizdevums-lv-3x/aizdevums_settings.png)
 
 ### Srorefront Screenshot
 
 ![alt_text](https://partneris.lv/image/documentation/aizdevums-lv-3x/calculator.png)
+
+![alt_text](https://partneris.lv/image/documentation/aizdevums-lv-3x/aizdevums_checkout.png)
 
 &nbsp;
 &nbsp; 
